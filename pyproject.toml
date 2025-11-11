@@ -1,0 +1,11 @@
+[project]
+name = "managerpro-telegram-bot"
+version = "4.0.0"
+description = "Employee management Telegram bot with check-in/check-out and break tracking"
+authors = ["ManagerProBot Team"]
+requires-python = ">=3.11"
+dependencies = [
+    "psycopg2-binary>=2.9.11",
+    "python-dotenv>=1.2.1",
+    "python-telegram-bot[all]>=22.5",
+]
